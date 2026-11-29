@@ -2,7 +2,7 @@
 
 **The Only One Odoo ERP Ready to Use OS** — for beginners and ordinary people. **Always free.**
 
-[![Download ISO](https://img.shields.io/badge/Download%20ISO-v1.57%20(6.1%20GB)-c8161d?style=for-the-badge&logo=linux&logoColor=white)](https://archive.org/download/linexia_business_1.57/linexia_business_1.57.iso)
+[![Download ISO](https://img.shields.io/badge/Download%20ISO-v1.59%20(6.3%20GB)-c8161d?style=for-the-badge&logo=linux&logoColor=white)](https://archive.org/download/linexia_business_1.59/linexia_business_1.59.iso)
 [![Website](https://img.shields.io/badge/Website-linexia.org-17171c?style=for-the-badge)](https://www.linexia.org/)
 
 Linexia Business is a lightweight, stable Linux operating system (based on Debian 13, COSMIC desktop) that ships with **Odoo ERP & POS ready to use** right after installation — no server setup, no license fees. Built in Yogyakarta for small businesses (UMKM).
@@ -16,16 +16,24 @@ Linexia Business is a lightweight, stable Linux operating system (based on Debia
 ## Download & install
 | | |
 |---|---|
-| Latest version | **1.57** |
-| ISO (direct) | [linexia_business_1.57.iso](https://archive.org/download/linexia_business_1.57/linexia_business_1.57.iso) |
-| Torrent | [linexia_business_1.57_archive.torrent](https://archive.org/download/linexia_business_1.57/linexia_business_1.57_archive.torrent) |
-| SHA256 | `a2136fa4c56ed564212381d9788255b5c77d012ff09da6cfc3f01ab922652731` |
+| Latest version | **1.59** (Debian 13.8, COSMIC 1.12, kernel 6.12) |
+| ISO (direct) | [linexia_business_1.59.iso](https://archive.org/download/linexia_business_1.59/linexia_business_1.59.iso) |
+| Torrent | [linexia_business_1.59_archive.torrent](https://archive.org/download/linexia_business_1.59/linexia_business_1.59_archive.torrent) |
+| Mirror | [SourceForge](https://sourceforge.net/projects/linexia-business/files/1.59/) |
+| SHA256 | `013ceb5571cebf305a800295c1e29635aabe4f3f734e1692f2d4b52112a52251` |
 | All versions | [archive.org/details/@linexia](https://archive.org/details/@linexia) |
 
-1. Download the ISO (≈6.1 GB).
-2. Optional: verify with `sha256sum linexia_business_1.57.iso` — it must match the SHA256 above.
+1. Download the ISO (≈6.3 GB).
+2. Optional: verify with `sha256sum linexia_business_1.59.iso` — it must match the SHA256 above.
 3. Write it to a USB drive (16 GB or larger) with balenaEtcher, Rufus (DD mode) or Ventoy.
 4. Boot the PC from the USB drive and follow the installer.
+
+## Guides
+- [User guide (PDF, English)](https://www.linexia.org/panduan-linexia-business/) — 46 pages, from USB stick to the Odoo point of sale
+- [Get started: install Linexia](https://www.linexia.org/get-started/)
+- [Create a bootable USB with Ventoy](https://www.linexia.org/create-bootable-usb-with-ventoy/)
+- [Free POS software for PC (works offline)](https://www.linexia.org/free-pos-software-for-pc/)
+- [Install the Bazaar app store on any Linux distro](https://www.linexia.org/install-bazaar-app-store-linux/)
 
 ## Source & build configuration
 Linexia Business is built from an installed Debian 13 system with [penguins-eggs](https://github.com/pieroproietti/penguins-eggs) and the Calamares installer. This repository holds the system configuration files and package lists Linexia adds on top of Debian. See [docs/BUILD.md](docs/BUILD.md) for the build steps.
@@ -35,3 +43,5 @@ Build configuration and scripts: [GPL-3.0](LICENSE). Every bundled program keeps
 
 ---
 🇮🇩 **Linux ringan + Odoo ERP dan Kasir gratis untuk UMKM.** Unduh ISO di atas, tulis ke flashdisk (min. 16 GB) dengan balenaEtcher/Rufus/Ventoy, lalu boot dari flashdisk.
+
+**Panduan:** [Panduan Penggunaan (PDF)](https://www.linexia.org/panduan-linexia-business/) · [Cara Memulai](https://www.linexia.org/cara-memulai/) · [Aplikasi kasir gratis untuk PC](https://www.linexia.org/aplikasi-kasir-gratis/) · kasir untuk [warung](https://www.linexia.org/aplikasi-kasir-gratis-untuk-warung/), [toko bangunan](https://www.linexia.org/aplikasi-kasir-gratis-untuk-toko-bangunan/), [kafe](https://www.linexia.org/aplikasi-kasir-gratis-untuk-kafe/) · [ERP gratis untuk UMKM](https://www.linexia.org/erp-gratis/)
