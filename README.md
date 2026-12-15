@@ -2,7 +2,7 @@
 
 **The Only One Odoo ERP Ready to Use OS** — for beginners and ordinary people. **Always free.**
 
-[![Download ISO](https://img.shields.io/badge/Download%20ISO-v1.59%20(6.3%20GB)-c8161d?style=for-the-badge&logo=linux&logoColor=white)](https://archive.org/download/linexia_business_1.59/linexia_business_1.59.iso)
+[![Download ISO](https://img.shields.io/badge/Download%20ISO-v1.62%20(5.6%20GB)-c8161d?style=for-the-badge&logo=linux&logoColor=white)](https://archive.org/download/linexia_business_1.62/linexia_business_1.62.iso)
 [![Website](https://img.shields.io/badge/Website-linexia.org-17171c?style=for-the-badge)](https://www.linexia.org/)
 
 Linexia Business is a lightweight, stable Linux operating system (based on Debian 13, COSMIC desktop) that ships with **Odoo ERP & POS ready to use** right after installation — no server setup, no license fees. Built in Yogyakarta for small businesses (UMKM).
@@ -16,15 +16,15 @@ Linexia Business is a lightweight, stable Linux operating system (based on Debia
 ## Download & install
 | | |
 |---|---|
-| Latest version | **1.59** (Debian 13.8, COSMIC 1.12, kernel 6.12) |
-| ISO (direct) | [linexia_business_1.59.iso](https://archive.org/download/linexia_business_1.59/linexia_business_1.59.iso) |
-| Torrent | [linexia_business_1.59_archive.torrent](https://archive.org/download/linexia_business_1.59/linexia_business_1.59_archive.torrent) |
-| Mirror | [SourceForge](https://sourceforge.net/projects/linexia-business/files/1.59/) |
-| SHA256 | `013ceb5571cebf305a800295c1e29635aabe4f3f734e1692f2d4b52112a52251` |
+| Latest version | **1.62** (15 December 2026; Debian 13.8, COSMIC 1.12, kernel 6.12) |
+| ISO (direct) | [linexia_business_1.62.iso](https://archive.org/download/linexia_business_1.62/linexia_business_1.62.iso) |
+| Torrent | [linexia_business_1.62_archive.torrent](https://archive.org/download/linexia_business_1.62/linexia_business_1.62_archive.torrent) |
+| Mirror | [SourceForge](https://sourceforge.net/projects/linexia-business/files/1.62/) |
+| SHA256 | `5a36860de87547beb4f6a98b54ba63c6b6aea6adef64f3de4cb19f4d5e066931` |
 | All versions | [archive.org/details/@linexia](https://archive.org/details/@linexia) |
 
-1. Download the ISO (≈6.3 GB).
-2. Optional: verify with `sha256sum linexia_business_1.59.iso` — it must match the SHA256 above.
+1. Download the ISO (≈5.6 GB).
+2. Optional: verify with `sha256sum linexia_business_1.62.iso` — it must match the SHA256 above.
 3. Write it to a USB drive (16 GB or larger) with balenaEtcher, Rufus (DD mode) or Ventoy.
 4. Boot the PC from the USB drive and follow the installer.
 

@@ -29,8 +29,6 @@ software and firmware. These are not open source and keep their own licence term
   (`firmware-*`, `intel-microcode`)
 - SoftMaker FreeOffice 2024
 - Dropbox
-- Warp Terminal
 - Zoom (Flatpak `us.zoom.Zoom`)
-- Master PDF Editor (Flatpak `net.code_industry.MasterPDFEditor`)
 
 Users can remove any of them after installation.
